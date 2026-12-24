@@ -1,5 +1,4 @@
-//! The VectorCraft brand mark: the app icon (the engraved dragon, `assets/app-icon/`, see its
-//! README). The PNG carries the icon's rounded corners; it is decoded once and shared by the app
+//! The Aha Swoop pen nib from `assets/app-icon/` is decoded once and shared by the app
 //! bar's `Picture` and the About box, which upload and mipmap it themselves.
 
 use std::sync::{Arc, OnceLock};
@@ -37,8 +36,10 @@ mod tests {
         let img = image();
         let [w, h] = img.size;
         assert!(w > 1 && h > 1, "{:?}", img.size);
-        let centre = img.pixels[(h / 2) * w + w / 2].a();
-        assert_eq!(centre, 255, "the centre is opaque");
-        assert!(img.pixels[0].a() < centre, "the rounded corner is more transparent than the centre");
+        let alpha = |x: usize, y: usize| img.pixels[y * w + x].a();
+        assert_eq!(alpha(w / 2, h / 2), 0, "the pen nib has a transparent cutout");
+        assert_eq!(alpha(w / 2, h / 4), 255, "the upper stroke is opaque");
+        assert_eq!(alpha(w / 4, h / 2), 255, "the left stroke is opaque");
+        assert_eq!(alpha(0, 0), 0, "the outside corner is transparent");
     }
 }

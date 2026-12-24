@@ -90,12 +90,12 @@ $Bin = Join-Path $TargetDir "$Target\release"
 # A nightly executable can never be packaged as the stable app: its identity, its updates and its
 # data folder are the nightly ones, and the MSI would install it over the stable installation.
 $productName = (Get-Item -LiteralPath (Join-Path $Bin 'vectorcraft.exe')).VersionInfo.ProductName
-if ($productName -eq 'VectorCraft Nightly') {
-  throw 'a VectorCraft Nightly executable cannot be packaged as stable (use package.ps1 -Nightly)'
+if ($productName -eq 'Aha Swoop Nightly') {
+  throw 'an Aha Swoop Nightly executable cannot be packaged as stable (use package.ps1 -Nightly)'
 }
 # No VERSIONINFO at all reads as an empty name, and an executable built without the resource
 # compiler (or taken from another source with -SkipBuild) must not reach the stable MSI that way.
-if ($productName -cne 'VectorCraft') {
+if ($productName -cne 'Aha Swoop') {
   throw "the executable has no stable VERSIONINFO (ProductName '$productName'); rebuild with the resource compiler available"
 }
 
@@ -151,7 +151,7 @@ if (Test-Path (Join-Path $Root 'licenses')) {
 }
 
 # ---- MSI ---------------------------------------------------------------------------------------
-# The setup wizard's art, drawn here from the app icon so the MSI shows VectorCraft rather than
+# The setup wizard's art, drawn here from the app icon so the MSI shows Aha Swoop rather than
 # WiX's stock bitmaps: a 493x58 banner across the top of the inner pages (the page title is drawn
 # over its left side, so that stays white) and a 493x312 backdrop for the Welcome and Finish pages
 # (their text sits on the right; the left 164 px are ours). Both must be 24-bit BMPs.

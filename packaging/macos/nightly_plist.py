@@ -33,8 +33,8 @@ def render(template: bytes, version: str, commit: str) -> bytes:
     for key in ASSOCIATIONS:
         data.pop(key, None)
     data.update(
-        CFBundleDisplayName="VectorCraft Nightly",
-        CFBundleName="VectorCraft Nightly",
+        CFBundleDisplayName="Aha Swoop Nightly",
+        CFBundleName="Aha Swoop Nightly",
         CFBundleIdentifier=IDENTIFIER,
         CFBundleExecutable="VectorCraft",
         CFBundleIconFile="vectorcraft-nightly",

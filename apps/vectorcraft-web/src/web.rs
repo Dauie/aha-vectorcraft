@@ -255,7 +255,12 @@ fn detect_language() {
     }
     i18n::set_system_locales(tags.as_slice());
     if let Some(el) = element(LOADING_ID) {
-        el.set_text_content(Some(i18n::message(i18n::system_lang(), "Loading VectorCraft…").as_str()));
+        // Keep the upstream translation key, including the Hungarian article and Hindi spelling.
+        let loading = i18n::message(i18n::system_lang(), "Loading VectorCraft…")
+            .replace("A VectorCraft ", "Az Aha Swoop ")
+            .replace("वेक्टर क्रेफ्ट", "Aha Swoop")
+            .replace("VectorCraft", "Aha Swoop");
+        el.set_text_content(Some(&loading));
     }
 }
 
