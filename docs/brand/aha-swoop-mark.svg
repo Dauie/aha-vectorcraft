@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><title>Aha Swoop</title><defs>
+<linearGradient id="ribbon" x1="40" y1="40" x2="226" y2="226" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2563EB"/><stop offset=".34" stop-color="#5744FF"/>
+<stop offset=".53" stop-color="#8B5CF6"/><stop offset=".73" stop-color="#FF6B8B"/>
+<stop offset="1" stop-color="#FFC557"/></linearGradient>
+<radialGradient id="light" cx="52" cy="60" r="110" gradientUnits="userSpaceOnUse">
+<stop stop-color="#29C7FF" stop-opacity=".9"/><stop offset="1" stop-color="#29C7FF" stop-opacity="0"/></radialGradient>
+<linearGradient id="fold" x1="20" y1="150" x2="120" y2="240" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2563EB"/><stop offset=".47" stop-color="#374DFF"/><stop offset="1" stop-color="#9B55FF"/></linearGradient>
+</defs><g fill="url(#ribbon)" fill-rule="evenodd" stroke-linejoin="round" stroke-linecap="round"><path d="M38 41L164 69L198 141L141 198L69 164L38 41ZM68 82L94 108A23 23 0 1 0 108 94L82 68L58 62Z"/><path d="M155 210L210 155L222 167Q230 175 222 183L183 222Q175 230 167 222Z" fill="url(#fold)"/></g></svg>

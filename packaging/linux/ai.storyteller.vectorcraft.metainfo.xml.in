@@ -5,7 +5,7 @@
   <id>ai.storyteller.vectorcraft</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT OR Apache-2.0</project_license>
-  <name>VectorCraft</name>
+  <name>Aha Swoop</name>
   <summary>Draw and edit vector illustrations, SVG and PDF</summary>
   <summary xml:lang="ru">Рисование и редактирование векторных иллюстраций, SVG и PDF</summary>
   <developer id="ai.storyteller">
@@ -13,12 +13,12 @@
   </developer>
   <description>
     <p>
-      VectorCraft is an open-source vector illustration app. Draw with pen, shape and brush tools,
+      Aha Swoop is an open-source vector illustration app. Draw with pen, shape and brush tools,
       style art with fills, strokes, gradients and live effects, lay out artboards and type, and
       open and save SVG and PDF.
     </p>
     <p xml:lang="ru">
-      VectorCraft — открытое приложение для векторной иллюстрации. Рисуйте пером, фигурами
+      Aha Swoop — открытое приложение для векторной иллюстрации. Рисуйте пером, фигурами
       и кистями, оформляйте графику заливками, обводками, градиентами и динамическими
       эффектами, размещайте монтажные области и текст, открывайте и сохраняйте SVG и PDF.
     </p>
@@ -26,10 +26,8 @@
   <launchable type="desktop-id">ai.storyteller.vectorcraft.desktop</launchable>
   <icon type="stock">ai.storyteller.vectorcraft</icon>
   <!-- Only url types known to appstream 0.15 (Ubuntu 22.04, where CI validates): no vcs-browser. -->
-  <url type="homepage">https://getartcraft.com/apps/vectorcraft</url>
-  <url type="bugtracker">https://github.com/storytold/vectorcraft/issues</url>
-  <url type="help">https://github.com/storytold/vectorcraft</url>
-  <url type="contact">https://discord.gg/artcraft</url>
+  <url type="homepage">https://github.com/Dauie/aha-vectorcraft</url>
+  <url type="help">https://github.com/Dauie/aha-vectorcraft#quick-start</url>
   <categories>
     <category>Graphics</category>
     <category>2DGraphics</category>

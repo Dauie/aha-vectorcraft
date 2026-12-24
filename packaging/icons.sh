@@ -15,11 +15,10 @@ trap 'rm -rf "$TMP"' EXIT
 
 command -v resvg >/dev/null || { echo "error: resvg not found (brew install resvg)" >&2; exit 1; }
 
-# The SVG is a full-bleed 512 tile, used as-is on Windows and Linux. macOS icons follow Apple's grid:
-# the tile is 824/1024 of the canvas with a transparent margin, so widen the viewBox around it.
+# Center the 256-unit artwork at 80% of the macOS canvas.
 MAC="$TMP/mac.svg"
-sed 's/viewBox="0 0 512 512"/viewBox="-62.136 -62.136 636.272 636.272"/' "$SVG" >"$MAC"
-grep -q 'viewBox="-62.136' "$MAC" || { echo "error: $SVG has no 512 viewBox" >&2; exit 1; }
+sed 's/viewBox="0 0 256 256"/viewBox="-32 -32 320 320"/' "$SVG" >"$MAC"
+grep -q 'viewBox="-32 -32 320 320"' "$MAC" || { echo "error: $SVG has no 256 viewBox" >&2; exit 1; }
 
 render() { resvg -w "$2" -h "$2" "$1" "$3" </dev/null; }
 
@@ -33,7 +32,8 @@ for s in 16 24 32 48 64 128 256 512; do
   render "$SVG" "$s" "$DIR/hicolor/${s}x${s}/apps/$ID.png"
 done
 mkdir -p "$DIR/hicolor/scalable/apps"
-cp "$DIR/vectorcraft-small.svg" "$DIR/hicolor/scalable/apps/$ID.svg"
+cp "$SVG" "$DIR/vectorcraft-small.svg"
+cp "$SVG" "$DIR/hicolor/scalable/apps/$ID.svg"
 
 # Windows .ico.
 ICO_PNGS=()

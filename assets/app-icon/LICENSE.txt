@@ -1,12 +1,19 @@
-VectorCraft app icon (vectorcraft.svg, vectorcraft-small.svg and every file derived from them in this
-directory: vectorcraft-1024.png, vectorcraft-macos-512.png, vectorcraft.icns, vectorcraft.ico, hicolor/).
+Aha Swoop artwork
 
-Original artwork made for this project by the project owner, drawn in ArtCraft and vectorised for
-VectorCraft (no third-party material). Licensed like the rest of VectorCraft, under either of
+Copyright (c) 2026 Aha Studio contributors
+SPDX-License-Identifier: MIT OR Apache-2.0
 
-  * Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
-  * MIT license (https://opensource.org/licenses/MIT)
+The original Aha Swoop icons in this directory (including hicolor and
+Nightly variants) and the Aha Swoop marks and wordmarks in docs/brand/
+are available under either the MIT License or the Apache License, Version
+2.0, at your option. See LICENSE-MIT and LICENSE-APACHE at the repository
+root for the license texts. The copyright notice above applies to this
+artwork. The wordmarks use outlined Inter lettering; no font is embedded.
 
-at your option.
+Aha trademark rights are reserved. These copyright licenses do not grant
+permission to use Aha names or marks as your own brand or imply endorsement.
 
-Regenerate the derived files with packaging/icons.sh.
+The original VectorCraft app artwork was created by the ArtCraft team
+and was licensed under MIT OR Apache-2.0. Its attribution does not apply
+to the replacement Aha artwork. The separate ArtCraft trademark terms
+in docs/brand/LICENSE-brand.txt apply only to the upstream ArtCraft marks.
